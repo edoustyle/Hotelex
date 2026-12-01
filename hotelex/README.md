@@ -1,4 +1,4 @@
-# Hotelex
+# Hotelex · versão 2023 (renovada)
 
 Sistema web de reservas de hotéis desenvolvido para a disciplina de Programação Web.
 Hóspedes buscam hotéis, veem os detalhes e fazem reservas; donos de hotéis anunciam suas propriedades.
@@ -18,13 +18,13 @@ Hóspedes buscam hotéis, veem os detalhes e fazem reservas; donos de hotéis an
 1. Instale o [XAMPP](https://www.apachefriends.org) e inicie **Apache** e **MySQL** no painel de controle.
 2. Coloque esta pasta em `C:\xampp\htdocs\Hotelex`.
 3. Crie o banco: abra <http://localhost/phpmyadmin>, vá em **Importar** e envie o arquivo
-   [`hotelex/database/hotelex.sql`](hotelex/database/hotelex.sql).
+   [`database/hotelex.sql`](database/hotelex.sql).
    *(o script apaga e recria o banco `hotelex` com dados de demonstração)*
-4. Acesse <http://localhost/Hotelex/>.
+4. Acesse <http://localhost/Hotelex/hotelex/>.
 
 **Usuário de demonstração:** `demo@hotelex.com` / senha `hotelex123`
 
-Para mudar usuário/senha do banco, edite [`hotelex/includes/config.php`](hotelex/includes/config.php).
+Para mudar usuário/senha do banco, edite [`includes/config.php`](includes/config.php).
 
 ## Funcionalidades
 
@@ -48,7 +48,7 @@ total  = diária × número de noites
 ```
 
 O valor aparece na tela via JavaScript, mas o total gravado no banco é **sempre recalculado no servidor**
-(`preco_diaria()` em [`includes/funcoes.php`](hotelex/includes/funcoes.php)), para que ninguém altere o preço pelo navegador.
+(`preco_diaria()` em [`includes/funcoes.php`](includes/funcoes.php)), para que ninguém altere o preço pelo navegador.
 
 ## Estrutura
 
